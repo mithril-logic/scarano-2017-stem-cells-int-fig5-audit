@@ -1,0 +1,13 @@
+{
+  "inliers": 400,
+  "good_matches": 463,
+  "angle_deg": 90.39,
+  "scale": 0.9687,
+  "det": 0.9383,
+  "tx": 401.4,
+  "ty": 185.7,
+  "overlap_px": 92287,
+  "ncc": 0.922,
+  "ssim": 0.9212,
+  "mad": 10.94
+}
